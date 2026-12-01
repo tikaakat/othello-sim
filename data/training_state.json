@@ -2050,25 +2050,30 @@
       "generation": 818,
       "win_rate": 0.4,
       "benchmark_depth": 5
+    },
+    {
+      "generation": 820,
+      "win_rate": 0.0,
+      "benchmark_depth": 5
     }
   ],
   "active_population_ids": [
-    "G817-4D6E",
-    "G809-B447",
-    "G817-4482",
-    "G817-7FE7i",
-    "G813-9103",
     "G817-9CDD",
-    "G817-305D",
-    "G815-1F58i",
-    "G819-7ECCi",
     "G819-9D22",
-    "G819-7883",
-    "G819-9EA",
     "G819-69E8",
     "G819-9D5B",
-    "G819-4AA7",
-    "G819-485B"
+    "G813-9103",
+    "G817-305D",
+    "G819-485B",
+    "G819-7ECCi",
+    "G821-197Ei",
+    "G821-315F",
+    "G821-4483",
+    "G821-796D",
+    "G821-2FB1",
+    "G821-69D6",
+    "G821-3CF1",
+    "G821-416B"
   ],
   "title_holder_defeats": [
     {
@@ -2151,22 +2156,18 @@
     }
   ],
   "guaranteed_families": [
+    "La",
+    "Ww",
     "Qe",
     "Fa",
-    "Ui",
-    "Ww",
     "Yl",
-    "La",
     "Tz",
-    "Xc"
+    "Jb",
+    "Qy"
   ],
   "grace_info": {
-    "Xc": 810,
-    "Tz": 812,
-    "Cj": 814,
-    "Oz": 816,
-    "Ru": 818,
     "Jb": 820,
-    "Qy": 822
+    "Qy": 822,
+    "Wq": 824
   }
 }
