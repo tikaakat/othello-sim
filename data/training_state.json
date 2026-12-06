@@ -2145,25 +2145,30 @@
       "generation": 856,
       "win_rate": 0.6,
       "benchmark_depth": 5
+    },
+    {
+      "generation": 858,
+      "win_rate": 0.2,
+      "benchmark_depth": 5
     }
   ],
   "active_population_ids": [
     "G849-26F5",
+    "G855-6DF7i",
     "G855-9730",
-    "G855-E11",
-    "G855-65B5",
+    "G857-3F7F",
     "G853-28CC",
     "G855-59DF",
-    "G853-4ACB",
-    "G855-6DF7i",
-    "G857-9C1Ai",
-    "G857-239F",
-    "G857-ABFA",
-    "G857-7AC0",
-    "G857-1A3D",
     "G857-55AC",
-    "G857-3F7F",
-    "G857-A136"
+    "G853-4ACB",
+    "G859-95CCi",
+    "G859-637F",
+    "G859-3A01",
+    "G859-638D",
+    "G859-5472",
+    "G859-3EE6",
+    "G859-3F73",
+    "G859-862D"
   ],
   "title_holder_defeats": [
     {
@@ -2261,6 +2266,7 @@
     "Sd": 854,
     "Jl": 856,
     "Tj": 858,
-    "Ik": 860
+    "Ik": 860,
+    "Gw": 862
   }
 }
