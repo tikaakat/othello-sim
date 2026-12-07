@@ -1,5 +1,5 @@
 {
-  "benchmark_depth": 6,
+  "benchmark_depth": 5,
   "win_rate_history": [
     {
       "generation": 0,
@@ -2185,25 +2185,30 @@
       "generation": 872,
       "win_rate": 0.8,
       "benchmark_depth": 5
+    },
+    {
+      "generation": 874,
+      "win_rate": 0.0,
+      "benchmark_depth": 6
     }
   ],
   "active_population_ids": [
-    "G849-26F5",
-    "G869-1686",
-    "G871-669C",
-    "G871-1291",
-    "G869-579E",
-    "G871-5AD4",
-    "G871-32F4i",
-    "G869-8290",
-    "G873-775Ai",
-    "G873-5D5C",
-    "G873-3240",
-    "G873-1AD",
-    "G873-85A6",
-    "G873-99FF",
     "G873-7870",
-    "G873-9459"
+    "G849-26F5",
+    "G869-579E",
+    "G873-85A6",
+    "G871-1291",
+    "G873-775Ai",
+    "G873-3240",
+    "G873-99FF",
+    "G875-61C1i",
+    "G875-55D4",
+    "G875-69E8",
+    "G875-5A1B",
+    "G875-800F",
+    "G875-325",
+    "G875-67BB",
+    "G875-3CB1"
   ],
   "title_holder_defeats": [
     {
@@ -2299,6 +2304,7 @@
     "Vd": 870,
     "Uf": 872,
     "Lm": 874,
-    "Ch": 876
+    "Ch": 876,
+    "No": 878
   }
 }
