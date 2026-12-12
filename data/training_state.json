@@ -2300,25 +2300,30 @@
       "generation": 918,
       "win_rate": 1.0,
       "benchmark_depth": 5
+    },
+    {
+      "generation": 920,
+      "win_rate": 0.4,
+      "benchmark_depth": 6
     }
   ],
   "active_population_ids": [
-    "G909-6932",
     "G913-728B",
-    "G915-AC8",
     "G917-35AE",
-    "G917-A24E",
-    "G917-8325",
-    "G915-1C3Bi",
-    "G917-88B3",
-    "G919-474Ci",
-    "G919-6FA4",
-    "G919-8A39",
-    "G919-F3C",
     "G919-7B4F",
-    "G919-7874",
-    "G919-5AE4",
-    "G919-3625"
+    "G919-6FA4",
+    "G917-A24E",
+    "G917-88B3",
+    "G919-3625",
+    "G919-474Ci",
+    "G921-4B40i",
+    "G921-6AE9",
+    "G921-5C2A",
+    "G921-76B4",
+    "G921-53AF",
+    "G921-9232",
+    "G921-916D",
+    "G921-E5E"
   ],
   "title_holder_defeats": [
     {
@@ -2401,22 +2406,18 @@
     }
   ],
   "guaranteed_families": [
-    "Rp",
-    "La",
-    "Gw",
-    "Sm",
-    "Qe",
     "Js",
-    "Ak",
-    "Ww"
+    "Qe",
+    "Gw",
+    "La",
+    "Ww",
+    "Sm",
+    "Mh",
+    "Rp"
   ],
   "grace_info": {
-    "Ak": 910,
-    "Rp": 912,
-    "Dj": 914,
-    "Wh": 916,
-    "Mh": 918,
     "Im": 920,
-    "Sb": 922
+    "Sb": 922,
+    "Do": 924
   }
 }
