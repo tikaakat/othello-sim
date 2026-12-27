@@ -274174,7 +274174,7 @@
       "parity_weight": 5.695123125231236,
       "center_weight": 4.728870923941904
     },
-    "elo": 2220.4522988807357,
+    "elo": 2235.956922232953,
     "match_history": [
       {
         "opponent": "G1069-96A7",
@@ -274235,6 +274235,26 @@
         "opponent": "G1075-3DDE",
         "result": "win",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-32D8",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-3798",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-AE04",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-9EE0i",
+        "result": "win",
+        "generation": 1078
       }
     ],
     "family_label": "Au"
@@ -274334,7 +274354,7 @@
       "parity_weight": 2.5950162539712984,
       "center_weight": 3.8341249015925816
     },
-    "elo": 1632.4825927290176,
+    "elo": 1644.4723891245646,
     "match_history": [
       {
         "opponent": "G1069-8FBi",
@@ -274375,6 +274395,26 @@
         "opponent": "G1071-89CB",
         "result": "win",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-21CC",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-5C31",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-959C",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1071-38A",
+        "result": "loss",
+        "generation": 1078
       }
     ],
     "family_label": "Bs"
@@ -274574,7 +274614,7 @@
       "parity_weight": 7.927804537706622,
       "center_weight": 6.173291069383995
     },
-    "elo": 2163.702069010084,
+    "elo": 2199.710580377626,
     "match_history": [
       {
         "opponent": "G1069-6687",
@@ -274615,6 +274655,26 @@
         "opponent": "G1075-2333",
         "result": "loss",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-5C31",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-32D8",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-9EE0i",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-2333",
+        "result": "win",
+        "generation": 1078
       }
     ],
     "family_label": "Md"
@@ -274714,7 +274774,7 @@
       "parity_weight": 9.436652043539862,
       "center_weight": 2.025824594738495
     },
-    "elo": 1460.5546467296915,
+    "elo": 1499.4687118809165,
     "match_history": [
       {
         "opponent": "G1073-9EE0i",
@@ -274735,6 +274795,26 @@
         "opponent": "G1071-A139i",
         "result": "loss",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-129Ei",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-691",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-520",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-21CC",
+        "result": "win",
+        "generation": 1078
       }
     ],
     "family_label": "Xe"
@@ -274754,7 +274834,7 @@
       "parity_weight": 4.341608098475988,
       "center_weight": 1.156034638639777
     },
-    "elo": 3296.734142213021,
+    "elo": 3302.171577323498,
     "match_history": [
       {
         "opponent": "G1071-95D2",
@@ -274775,6 +274855,26 @@
         "opponent": "G1075-14AA",
         "result": "win",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-53C6",
+        "result": "draw",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-70C9i",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-14AA",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-AE04",
+        "result": "win",
+        "generation": 1078
       }
     ],
     "family_label": "Qe"
@@ -274794,7 +274894,7 @@
       "parity_weight": 1.095391141604836,
       "center_weight": 2.2210513485263346
     },
-    "elo": 3169.9692871793177,
+    "elo": 3112.3152691101445,
     "match_history": [
       {
         "opponent": "G1071-89CB",
@@ -274845,6 +274945,26 @@
         "result": "loss",
         "generation": 1076,
         "color": "black"
+      },
+      {
+        "opponent": "G1077-73A7",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-53C6",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-129Ei",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-959C",
+        "result": "loss",
+        "generation": 1078
       }
     ],
     "family_label": "Jq"
@@ -274864,7 +274984,7 @@
       "parity_weight": 8.384626486438949,
       "center_weight": 0.6417116867806596
     },
-    "elo": 2879.6004731380863,
+    "elo": 2901.236504239829,
     "match_history": [
       {
         "opponent": "G1069-9B5F",
@@ -274885,6 +275005,26 @@
         "opponent": "G1075-691",
         "result": "loss",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-AE04",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-73A7",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-691",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-520",
+        "result": "win",
+        "generation": 1078
       }
     ],
     "family_label": "Lz"
@@ -274904,7 +275044,7 @@
       "parity_weight": 1.5311097729484815,
       "center_weight": 2.5550538291446707
     },
-    "elo": 2864.624708442698,
+    "elo": 2819.811725731803,
     "match_history": [
       {
         "opponent": "G1073-7E06",
@@ -274925,6 +275065,26 @@
         "opponent": "G1075-1626",
         "result": "win",
         "generation": 1076
+      },
+      {
+        "opponent": "G1077-3798",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-AE04",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-70C9i",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-14AA",
+        "result": "loss",
+        "generation": 1078
       }
     ],
     "family_label": "Wh"
@@ -275064,8 +275224,29 @@
       "parity_weight": 3.6045066969553714,
       "center_weight": 9.991399847373975
     },
-    "elo": 1500.0,
-    "match_history": [],
+    "elo": 1503.466276213817,
+    "match_history": [
+      {
+        "opponent": "G1075-70C9i",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-21CC",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-2333",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-32D8",
+        "result": "loss",
+        "generation": 1078
+      }
+    ],
     "family_label": "Jw"
   },
   {
@@ -275083,8 +275264,29 @@
       "parity_weight": 4.341608098475988,
       "center_weight": 1.156034638639777
     },
-    "elo": 3296.734142213021,
-    "match_history": [],
+    "elo": 3285.6142252542227,
+    "match_history": [
+      {
+        "opponent": "G1075-691",
+        "result": "draw",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-2333",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-5C31",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-73A7",
+        "result": "loss",
+        "generation": 1078
+      }
+    ],
     "family_label": "Qe"
   },
   {
@@ -275102,8 +275304,59 @@
       "parity_weight": 1.095391141604836,
       "center_weight": 2.2210513485263346
     },
-    "elo": 3169.9692871793177,
-    "match_history": [],
+    "elo": 3216.5816269598413,
+    "match_history": [
+      {
+        "opponent": "G1075-2333",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-14AA",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-3798",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-53C6",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "benchmark",
+        "result": "loss",
+        "generation": 1078,
+        "color": "white"
+      },
+      {
+        "opponent": "benchmark",
+        "result": "loss",
+        "generation": 1078,
+        "color": "black"
+      },
+      {
+        "opponent": "benchmark",
+        "result": "loss",
+        "generation": 1078,
+        "color": "black"
+      },
+      {
+        "opponent": "benchmark",
+        "result": "loss",
+        "generation": 1078,
+        "color": "black"
+      },
+      {
+        "opponent": "benchmark",
+        "result": "loss",
+        "generation": 1078,
+        "color": "white"
+      }
+    ],
     "family_label": "Jq"
   },
   {
@@ -275121,8 +275374,29 @@
       "parity_weight": 8.384626486438949,
       "center_weight": 0.6417116867806596
     },
-    "elo": 2879.6004731380863,
-    "match_history": [],
+    "elo": 2877.0608536163404,
+    "match_history": [
+      {
+        "opponent": "G1075-14AA",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-520",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1071-38A",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-691",
+        "result": "loss",
+        "generation": 1078
+      }
+    ],
     "family_label": "Lz"
   },
   {
@@ -275140,8 +275414,29 @@
       "parity_weight": 1.5311097729484815,
       "center_weight": 3.1531367041901466
     },
-    "elo": 2864.624708442698,
-    "match_history": [],
+    "elo": 2845.355481020017,
+    "match_history": [
+      {
+        "opponent": "G1075-520",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1071-38A",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-73A7",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-5C31",
+        "result": "loss",
+        "generation": 1078
+      }
+    ],
     "family_label": "Wh"
   },
   {
@@ -275159,8 +275454,29 @@
       "parity_weight": 6.05126172423462,
       "center_weight": 4.728870923941904
     },
-    "elo": 2220.4522988807357,
-    "match_history": [],
+    "elo": 2187.507816328134,
+    "match_history": [
+      {
+        "opponent": "G1071-38A",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-959C",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-21CC",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-129Ei",
+        "result": "win",
+        "generation": 1078
+      }
+    ],
     "family_label": "Au"
   },
   {
@@ -275178,8 +275494,29 @@
       "parity_weight": 7.927804537706622,
       "center_weight": 7.428009741491388
     },
-    "elo": 2163.702069010084,
-    "match_history": [],
+    "elo": 2212.5161044466704,
+    "match_history": [
+      {
+        "opponent": "G1073-959C",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1073-9EE0i",
+        "result": "win",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-53C6",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-3798",
+        "result": "win",
+        "generation": 1078
+      }
+    ],
     "family_label": "Md"
   },
   {
@@ -275197,8 +275534,181 @@
       "parity_weight": 2.5950162539712984,
       "center_weight": 3.8341249015925816
     },
-    "elo": 1632.4825927290176,
-    "match_history": [],
+    "elo": 1572.439726055235,
+    "match_history": [
+      {
+        "opponent": "G1073-9EE0i",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-129Ei",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1077-32D8",
+        "result": "loss",
+        "generation": 1078
+      },
+      {
+        "opponent": "G1075-70C9i",
+        "result": "loss",
+        "generation": 1078
+      }
+    ],
     "family_label": "Bs"
+  },
+  {
+    "id": "G1079-8088i",
+    "generation": 1079,
+    "parent_a_id": null,
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 4.229103238619581,
+      "danger_zone_weight": 3.351624177316296,
+      "mobility_weight": 6.531899666001129,
+      "edge_stability_weight": 4.181787445002281,
+      "frontier_weight": 5.837382397953585,
+      "disc_weight": 9.76853659604048,
+      "parity_weight": 2.693714508405729,
+      "center_weight": 9.778450847508513
+    },
+    "elo": 1500.0,
+    "match_history": [],
+    "family_label": "Vj"
+  },
+  {
+    "id": "G1079-35DF",
+    "generation": 1079,
+    "parent_a_id": "G1075-691",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 6.814414191704808,
+      "danger_zone_weight": 9.31514995171632,
+      "mobility_weight": 3.912758037434058,
+      "edge_stability_weight": 1.6812786958477675,
+      "frontier_weight": 4.9193944347669465,
+      "disc_weight": 2.0634763192007095,
+      "parity_weight": 4.341608098475988,
+      "center_weight": 1.156034638639777
+    },
+    "elo": 3302.171577323498,
+    "match_history": [],
+    "family_label": "Qe"
+  },
+  {
+    "id": "G1079-6E3D",
+    "generation": 1079,
+    "parent_a_id": "G1077-73A7",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 7.767524481347896,
+      "danger_zone_weight": 13.706113216931266,
+      "mobility_weight": 5.249246222204129,
+      "edge_stability_weight": 1.3205267246527177,
+      "frontier_weight": 5.991484272037453,
+      "disc_weight": 2.1908688476403575,
+      "parity_weight": 1.095391141604836,
+      "center_weight": 2.2210513485263346
+    },
+    "elo": 3216.5816269598413,
+    "match_history": [],
+    "family_label": "Jq"
+  },
+  {
+    "id": "G1079-338D",
+    "generation": 1079,
+    "parent_a_id": "G1075-14AA",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 3.4797189436765366,
+      "danger_zone_weight": 9.5509210726332,
+      "mobility_weight": 3.31916784199088,
+      "edge_stability_weight": 5.105119390875349,
+      "frontier_weight": 2.2405127769373707,
+      "disc_weight": 4.273633611452502,
+      "parity_weight": 8.384626486438949,
+      "center_weight": 0.6417116867806596
+    },
+    "elo": 2901.236504239829,
+    "match_history": [],
+    "family_label": "Lz"
+  },
+  {
+    "id": "G1079-51E",
+    "generation": 1079,
+    "parent_a_id": "G1077-3798",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 7.311380182899245,
+      "danger_zone_weight": 0.6379378653980601,
+      "mobility_weight": 4.601866649809476,
+      "edge_stability_weight": 5.797334001431245,
+      "frontier_weight": 5.0063426800432245,
+      "disc_weight": 1.6947360417814208,
+      "parity_weight": 1.5311097729484815,
+      "center_weight": 3.1531367041901466
+    },
+    "elo": 2845.355481020017,
+    "match_history": [],
+    "family_label": "Wh"
+  },
+  {
+    "id": "G1079-4FB4",
+    "generation": 1079,
+    "parent_a_id": "G1071-38A",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 5.389018282494307,
+      "danger_zone_weight": 6.813125782851903,
+      "mobility_weight": 3.009848996209348,
+      "edge_stability_weight": 6.380468585106739,
+      "frontier_weight": 11.241043356799317,
+      "disc_weight": 6.4014666856904485,
+      "parity_weight": 7.0991202654093675,
+      "center_weight": 4.728870923941904
+    },
+    "elo": 2235.956922232953,
+    "match_history": [],
+    "family_label": "Au"
+  },
+  {
+    "id": "G1079-985",
+    "generation": 1079,
+    "parent_a_id": "G1077-5C31",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 9.552671122107302,
+      "danger_zone_weight": 3.594819152667658,
+      "mobility_weight": 0.7047631303816813,
+      "edge_stability_weight": 1.4609983222022553,
+      "frontier_weight": 6.424836226954117,
+      "disc_weight": 5.922490525661252,
+      "parity_weight": 7.927804537706622,
+      "center_weight": 7.428009741491388
+    },
+    "elo": 2212.5161044466704,
+    "match_history": [],
+    "family_label": "Md"
+  },
+  {
+    "id": "G1079-A5E1",
+    "generation": 1079,
+    "parent_a_id": "G1077-129Ei",
+    "parent_b_id": null,
+    "params": {
+      "corner_weight": 9.70314922243692,
+      "danger_zone_weight": 8.852187144577751,
+      "mobility_weight": 3.1181235915773775,
+      "edge_stability_weight": 4.923101786090168,
+      "frontier_weight": 5.821348154519793,
+      "disc_weight": 4.443954307148119,
+      "parity_weight": 4.086728368199186,
+      "center_weight": 11.42901285731809
+    },
+    "elo": 1503.466276213817,
+    "match_history": [],
+    "family_label": "Jw"
   }
 ]
